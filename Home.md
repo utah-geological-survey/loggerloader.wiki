@@ -4,11 +4,11 @@
 
 # Processing options
 There are two processing options one can use:
-* Single-Well Processing - 
+* [Single-Well Process](https://github.com/utah-geological-survey/loggerloader/wiki/Single-Well-Process) 
   * process one transducer file  
   * this is good for troubleshooting individual wells partially processing a file
   * barometric data that are measured over a similar time period are required.
-* Bulk Well Process - 
+* [Bulk Well Process](https://github.com/utah-geological-survey/loggerloader/wiki/Bulk-Well-Process)
   * Process an entire folder with well files
   * Table of manual measurements is required for this
   * Bulk processing requires more setup and information, but can process many files quickly
