@@ -1,4 +1,4 @@
-# Single-Well Processing
+# Single-Well Process
 ## 1. Select a well file
 * The application accepts a Solinst &copy; `.lev` or `.xle` file or a Global Water &copy; `.csv` file.  
 * Double-click on the white file box to open the file selection dialog.
