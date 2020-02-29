@@ -16,6 +16,7 @@
 * The corrected water level data will be in the `corrwl` file.
 * An automatic plot will be made showing the raw water level, raw barometric pressure data, and the corrected water level.
 * If the automatic plot gets messed up, just click the `Align Datasets` button again. Note that this will clear any changes you made to the table.
+* If the transducer is a Global Water, then barometric pressure will not be removed.
 ## 4. Bring in Manual measurements.
 * Manual measurements help fix any drift in transducer readings, and allows for applying real-world elevations to the relative measurements in transducer data.
 * For this step, you can either enter two manual readings using the `Manual Entry` tab or upload a .csv file of manual readings using the `Data Input` tab.
@@ -29,3 +30,14 @@
 * items in your locationid column must be integers
 * Match columns in your .csv file to their respective fields using the dropdown boxes provided.
 * Dropdown boxes should populate automatically with the names of the columns in your .csv 
+## 5. Fix drift
+* This aligns the closest manual measurement with the closest transducer measurements and compares the start and finish between the two
+* The fix drift button will use the manual measurements in the previous step to fix any linear drift in the transducers
+* Linear drift is assumed, and this tool does not fix nonlinear errors produced by the transducer. 
+* High drift values likely indicate an issue with the transducer or the manual measurements
+## 6. Align elevations and offset
+* Input elevation of the ground surface (not measurement point, unless the measurement point is at ground surface)
+* Input stickup, which is the distance from the ground surface to the measurement point.
+* Click the button to calculate the elevation
+## Save csv
+This button will open a dialog to save the final csv file
