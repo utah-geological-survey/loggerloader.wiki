@@ -19,9 +19,13 @@
 ## 4. Bring in Manual measurements.
 * Manual measurements help fix any drift in transducer readings, and allows for applying real-world elevations to the relative measurements in transducer data.
 * For this step, you can either enter two manual readings using the `Manual Entry` tab or upload a .csv file of manual readings using the `Data Input` tab.
-* If you choose to import a table in the `Manual Entry` tab:
+### Manual Entry
+* Input the date, then the time of the two manual measurements
+* Ideally, the manual measurements should be near the end and beginning of the transducer file
+* For data entry depth to water should be input as positive below ground surface, and negative if above ground surface
+### Data Input
 * Make sure your .csv file includes a column with the date-time of the manual measurement, the manual measurement, and column with a location id (integer)
 * Your .csv file must have a row with column names on the first line
-        * locationid must be an integer
-        * Match columns in your .csv file to their respective fields using the dropdown boxes provided.
-        * Dropdown boxes should populate automatically with the names of the columns in your .csv 
+* items in your locationid column must be integers
+* Match columns in your .csv file to their respective fields using the dropdown boxes provided.
+* Dropdown boxes should populate automatically with the names of the columns in your .csv 
