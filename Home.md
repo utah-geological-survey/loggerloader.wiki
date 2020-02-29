@@ -14,7 +14,7 @@ There are two processing options one can use:
   * Bulk processing requires more setup and information, but can process many files quickly
 
 
-## Graphs and Tables
+# Graphs and Tables
 The graph and table capabilities seen in the right-hand side of this application are based on the [`pandastable`](https://pandastable.readthedocs.io/en/latest/) library.  
 >Farrell, D 2016 DataExplore: An Application for General Data Analysis in Research and Education. Journal of Open Research Software, 4: e9, DOI: http://dx.doi.org/10.5334/jors.94  
 
