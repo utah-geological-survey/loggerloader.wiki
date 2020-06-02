@@ -6,9 +6,28 @@
 * When the file successfully loads, a table and graph will appear in the area of the right-hand side of the screen.
 * To plot data, click on the column header in the table that you want to plot, then click the `Plot` button under the graph.
 * Modifications to the table will be reflected in later processing steps and plotting
+## 1a. Fix Jumps and outliers (optional)
+* Sometimes data contains outliers, shifts, or extreme values that can interfere with other aspects of the data processing
+* This toolset can be skipped if your data does not contain any major spikes or offsets
+### Trim Extrema
+* Trim Extrema can be used to remove outliers that go beyond the y values of the rest of the data.  
+* This tool trims the data based on the y-limits that you set (Min. and Max. allowed values).  
+* This is best for removing spikes and is preferred to the Remove Spikes tool if possible.
+### Remove Spikes
+* Remove Spikes can take out data outliers using moving window functions.
+* it will remove values that go beyond the set number of standard deviations for the set window
+* Larger windows include more data and generally will remove fewer spikes
+* Smaller numbers of standard deviations will remove smaller and more spikes
+* Be careful, this tool can significantly change your data
+### Fix Jumps
+* Remove spikes and or outliers in data before using this or the tool will think they are shifts.
+* IF there is a major shift or jump (change point) in your data, you can use this to remove it
+* It works best if you estimate the size of your jump and set your tolerance to just below that value
+* Works best if the shift is much larger than other changes in your data. 
 ## 2. Select a barometric pressure file 
 * Barometric pressure is needed to remove barometric pressure from the absolute pressure of the nonvented pressure transducer
 * This interface is very similar to that of selecting a well file.  It was designed for `.xle` files.
+* As of right now, barometer data are required, even if the data are from a vented transducer.
 ## 3. Align the well and baro datasets.
 * This button aligns the well data to the barometric data, so that the measurement frequencies are identical.  
 * It defaults to a measurement frequency of 60 minutes, but that frequency can be adjusted.
