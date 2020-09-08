@@ -9,6 +9,7 @@
 ## 3. Pick directory with well files
 * The application is designed to analyze all of the files in a single folder.
 * Put all of the transducer files you want to analyze in a single folder and select this folder for this step.
+* Including files in the directory that you DO NOT want to analyze will cause an error. This includes the well info file.
 * Double-click the box to choose a folder
 * barometer files must also be in this folder
 * every barometer file listed for the corresponding wells in the well info table.
