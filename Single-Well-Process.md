@@ -54,6 +54,7 @@
 * The fix drift button will use the manual measurements in the previous step to fix any linear drift in the transducers
 * Linear drift is assumed, and this tool does not fix nonlinear errors produced by the transducer. 
 * High drift values likely indicate an issue with the transducer or the manual measurements
+* See the Fix Drift technical page for an in-depth explanation of how this process works.
 ## 6. Align elevations and offset
 * Input elevation of the ground surface (not measurement point, unless the measurement point is at ground surface)
 * Input stickup, which is the distance from the ground surface to the measurement point.
