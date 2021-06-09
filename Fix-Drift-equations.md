@@ -1,7 +1,7 @@
 ## Drift
 Two times are selected (t<sub>1</sub> and t<sub>2</sub>).  These times are usually the times of two manual measurements.<br>
 The script calculates the slope of the manual measurements (m<sub>M</sub>) and the transducer data at times t<sub>1</sub> and t<sub>2</sub> (m<sub>T</sub>).<br>
-The drift is the difference in slope between the manual measurements and the transducer measurements (m<sub>M</sub> - m<sub>T</sub>).
+The drift is the difference in slope between the manual measurements and the transducer measurements (m<sub>M</sub> - m<sub>T</sub>) between the two times.
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=\bg_white&space;m&space;=&space;\frac{(M_{1}-T_{1})-(M_{2}-T_{2})}{t_{1}-t_{2}}&space;=&space;m_{M}&space;-&space;m_{T}&space;=&space;\frac{(M_{1}-M_{2})}{t_{1}-t_{2}}&space;-&space;\frac{(T_{1}-T_{2})}{t_{1}-t_{2}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\bg_white&space;m&space;=&space;\frac{(M_{1}-T_{1})-(M_{2}-T_{2})}{t_{1}-t_{2}}&space;=&space;m_{M}&space;-&space;m_{T}&space;=&space;\frac{(M_{1}-M_{2})}{t_{1}-t_{2}}&space;-&space;\frac{(T_{1}-T_{2})}{t_{1}-t_{2}}" title="m = \frac{(M_{1}-T_{1})-(M_{2}-T_{2})}{t_{1}-t_{2}} = m_{M} - m_{T} = \frac{(M_{1}-M_{2})}{t_{1}-t_{2}} - \frac{(T_{1}-T_{2})}{t_{1}-t_{2}}" /></a>
 
